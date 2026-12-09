@@ -1,0 +1,14 @@
+{
+  "repo": {
+    "timestamp": 1796813065000
+  },
+  "packages": {
+    "com.voicesquad.app.voice_squad": {
+      "metadata": {
+        "description": {
+          "en-US": "VoiceSquad is a lightweight, ultra-low latency voice chat app built for gaming squads—without bloat, paywalls, or sluggish audio routing.\n\nWHY VOICESQUAD\n- Sub-40ms Voice (Agora SD-RTN): Selectable regional gateways (India, APAC, Japan, NA, Europe) and a built-in latency probe.\n- Zero Paywalls & Key Vault: Pool up to 10 Agora keys per server (10,000 free min/key/month) with automatic 90% key rotation and Agora REST usage sync.\n- Game-Friendly Audio: Route voice through Android's Media stream (keeping Bluetooth audio crisp) with a persistent notification bar for 1-tap Mute, Deafen, and PTT.\n\nPRO AUDIO & CONTROLS\n- VAD & Push-to-Talk with custom dB sensitivity and hangover delay\n- RNNoise AI & WebRTC noise suppression, echo cancellation, and AGC\n- Adjustable Opus bitrate (8–128 kbps), Voice/Music modes, and 5s local mic loopback test\n- Per-player volume sliders (0%–200%), mute-for-me, and priority speaker ducking\n\nPRIVATE SQUADS & MODERATION\n- Invite-only servers (no forced public lobbies), text/voice channels, polls, and custom icons/banners\n- Role-based staff controls (mute, kick, bans) and a gaming soundboard with anti-spam cooldowns\n"
+        }
+      }
+    }
+  }
+}
