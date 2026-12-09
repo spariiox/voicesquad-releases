@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1796809560000,
+    "timestamp": 1796812532000,
     "version": 20002,
     "name": "VoiceSquad F-Droid Repo",
     "icon": "icon.png",
@@ -15,8 +15,8 @@
     {
       "authorName": "spariiox",
       "categories": [
-        "Internet",
-        "Games"
+        "Voice Chat",
+        "Gaming"
       ],
       "suggestedVersionCode": "4001",
       "issueTracker": "https://github.com/spariiox/voicesquad-releases/issues",
@@ -29,10 +29,10 @@
       "lastUpdated": 1796809554000,
       "localized": {
         "en-US": {
-          "description": "VoiceSquad is a low-latency gaming voice chat and squad communication app built with Flutter and Agora RTC.\n\nFeatures:\n- Ultra-low latency voice channels powered by Agora SD-RTN\n- Voice Activity Detection (VAD) and Push-to-Talk (PTT) with notification quick controls\n- Per-user volume sliders, mute-for-me, priority speaker ducking, and staff moderation\n- Multi-server communities, invite codes, text channels, polls, and custom icons/banners\n- Built-in gaming soundboard and live connection latency badges\n",
+          "description": "VoiceSquad is a purpose-built, ultra-low latency gaming voice chat and private squad communication app engineered to run smoothly alongside mobile and desktop games without bloat, paywalls, or sluggish audio routing.\n\nWHY GAMERS CHOOSE VOICESQUAD OVER HEAVY CHAT APPS\n- Sub-40ms Edge Routing (Agora SD-RTN): Instead of routing voice through congested single-region relays, VoiceSquad connects through Agora's global Software-Defined Real-Time Network with selectable gateway regions (Auto, India, APAC, Japan, North America, Europe) and a built-in live network latency/jitter probe.\n- Zero Paywall Nitro Limits & BYO Key Vault: Every squad server can pool up to 10 Agora project keys (10,000 free monthly minutes per key) with automated synchronized key-pool rotation (configurable threshold, e.g. 90%) and live Agora REST usage sync \u2014 keeping voice free for your entire community without subscription tiers.\n- Real-Time Gaming Audio Stream Control: Route voice cleanly over Android's Media stream (so Bluetooth/in-game audio won't drop to muffled phone-call quality) or switch between Speakerphone, Earpiece, and Bluetooth on the fly.\n- Persistent Background Voice Service: Keep talking while minimized in-game with a lightweight Android foreground notification bar offering 1-tap Push-to-Talk latch, Mute, Deafen, and Disconnect controls.\n\nPRO AUDIO DSP & VOICE CONTROLS\n- Voice Activity Detection (VAD) & Push-to-Talk (PTT): Fine-tune dB sensitivity (-100 dB to 0 dB) or use auto-sensitivity, plus customizable PTT hangover delay (0\u20132000 ms).\n- AI Noise Suppression (RNNoise): Suppress mechanical keyboards, fans, and background chatter using standard WebRTC NS or deep neural network RNNoise filtering, paired with Echo Cancellation and Automatic Gain Control.\n- Studio & Comms Bitrate Modes: Switch between crisp Voice mode and 48 kHz stereo Music mode with adjustable Opus bitrate (8 kbps to 128 kbps) and up to 200% input/output boost.\n- Per-Player Mix & Priority Ducking: Adjust individual teammate volumes (0%\u2013200%), mute anyone locally just for yourself, and enable automatic audio ducking when you speak or when a Priority Speaker makes a callout.\n- 5-Second Local Mic Loopback Test & Live VU Meter: Verify how your mic actually sounds through your headset before dropping into a match.\n\nPRIVATE SQUAD SERVERS, CHAT & MODERATION\n- Private Invite-Only Squads: Create your own server or join friends via invite codes \u2014 no forced public lobbies.\n- Voice & Text Channels: Run persistent voice parties alongside real-time text chat, live polls, custom server icons, and custom banners.\n- Role-Based Moderation & Audit Tools: Owner, Moderator, and Captain permissions with live staff voice mute/unmute/kick, temporary or permanent server bans, and key vault management.\n- Gaming Soundboard: Trigger Gaming, Tactical, Meme, and Reaction clips with built-in anti-spam cooldowns.\n- Instant 1-Tap Profile Entry: Switch between Squad Accounts and Quick Guest profiles locally without losing your per-player audio mix.\n",
           "icon": "icon_KnFdVpFc0wTEb_NKyvJWpkTCTtXJpOLeRt3G0QpfSfQ=.png",
           "name": "VoiceSquad",
-          "summary": "Low-latency gaming voice chat, soundboard, and squad communities."
+          "summary": "Ultra-low latency gaming voice chat, AI noise filtering, and private squad hubs."
         }
       }
     }

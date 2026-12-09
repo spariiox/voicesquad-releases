@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <fdroid>
-	<repo icon="icon.png" name="VoiceSquad F-Droid Repo" pubkey="308203953082027da003020102020860b3f6408e8c3bdc300d06092a864886f70d01010c05003078310b300906035504061302494e3110300e06035504081307556e6b6e6f776e3110300e06035504071307556e6b6e6f776e3111300f060355040a13087370617269696f783110300e060355040b130752656c656173653120301e06035504031317566f696365537175616420462d44726f6964205265706f3020170d3236313230393033343634365a180f32303534303432363033343634365a3078310b300906035504061302494e3110300e06035504081307556e6b6e6f776e3110300e06035504071307556e6b6e6f776e3111300f060355040a13087370617269696f783110300e060355040b130752656c656173653120301e06035504031317566f696365537175616420462d44726f6964205265706f30820122300d06092a864886f70d01010105000382010f003082010a0282010100b6d063fdd0f3aa273e0de383a4c1950afa72d0aefe7b81af97a1363d1e8161e2598b731094b469e3ac39f8017467be5e8da5472165e1b77d4d4f50a8822b9129afd8d2dc86817aa7313e7c47d3fd2dc167dc5352c5f240ec611f89a7b6cf46be1964b82c8f859c9630e7bf79334b4f90bb24d681f6b32d0c85edca00a6a3e8b544b32915c159a2bb8cf1916ae518039d6c88e458692329f0d990e8dd1466d6654eb28432427d05b0bf041c78f196fd293a24f8f1383c7a7392e420541203a700055feb7799d718db7062d5a4ead738a99d89a0ef30f0f1a43b00f2298be69899a3f55f24c389a605660f6cee36debc367f4543eecf947556eeeb0467fabedd3d0203010001a321301f301d0603551d0e0416041423eacad55a7776059ce7750335ace0fcedd79284300d06092a864886f70d01010c05000382010100a7700f209e8115eafc7006786252c50f0baf33b6cb59bb3d7434cbc63895e66d23542aad5e62913ed82f2b452a73478d04d155b15943e4707293591a44fff5279fd743793451923b8c4b71a83327a4a4a09bd0e73ca038ac74b36402d0474852b7a0aaf1facccb7f130e964a39d8375c80bafa8a2f537af2b0050f54aa00d530884fcfa62bbe8b35cd93526cb20568293021984fd7b30cb2397b9a19dd505927875779d337eff387a01f047b8fbc76d71b31053f87ded377c51103281d4be18eddb83d542115b8d4023ec2067cd0961f1e2cac76c1e757127aba50195d6bd213b10ce55feb0a8245c13992ff457bc4e855b468218f294d473b28fcc549f940bb" timestamp="1796809560" url="https://spariiox.github.io/voicesquad-releases/fdroid/repo" version="20002">
+	<repo icon="icon.png" name="VoiceSquad F-Droid Repo" pubkey="308203953082027da003020102020860b3f6408e8c3bdc300d06092a864886f70d01010c05003078310b300906035504061302494e3110300e06035504081307556e6b6e6f776e3110300e06035504071307556e6b6e6f776e3111300f060355040a13087370617269696f783110300e060355040b130752656c656173653120301e06035504031317566f696365537175616420462d44726f6964205265706f3020170d3236313230393033343634365a180f32303534303432363033343634365a3078310b300906035504061302494e3110300e06035504081307556e6b6e6f776e3110300e06035504071307556e6b6e6f776e3111300f060355040a13087370617269696f783110300e060355040b130752656c656173653120301e06035504031317566f696365537175616420462d44726f6964205265706f30820122300d06092a864886f70d01010105000382010f003082010a0282010100b6d063fdd0f3aa273e0de383a4c1950afa72d0aefe7b81af97a1363d1e8161e2598b731094b469e3ac39f8017467be5e8da5472165e1b77d4d4f50a8822b9129afd8d2dc86817aa7313e7c47d3fd2dc167dc5352c5f240ec611f89a7b6cf46be1964b82c8f859c9630e7bf79334b4f90bb24d681f6b32d0c85edca00a6a3e8b544b32915c159a2bb8cf1916ae518039d6c88e458692329f0d990e8dd1466d6654eb28432427d05b0bf041c78f196fd293a24f8f1383c7a7392e420541203a700055feb7799d718db7062d5a4ead738a99d89a0ef30f0f1a43b00f2298be69899a3f55f24c389a605660f6cee36debc367f4543eecf947556eeeb0467fabedd3d0203010001a321301f301d0603551d0e0416041423eacad55a7776059ce7750335ace0fcedd79284300d06092a864886f70d01010c05000382010100a7700f209e8115eafc7006786252c50f0baf33b6cb59bb3d7434cbc63895e66d23542aad5e62913ed82f2b452a73478d04d155b15943e4707293591a44fff5279fd743793451923b8c4b71a83327a4a4a09bd0e73ca038ac74b36402d0474852b7a0aaf1facccb7f130e964a39d8375c80bafa8a2f537af2b0050f54aa00d530884fcfa62bbe8b35cd93526cb20568293021984fd7b30cb2397b9a19dd505927875779d337eff387a01f047b8fbc76d71b31053f87ded377c51103281d4be18eddb83d542115b8d4023ec2067cd0961f1e2cac76c1e757127aba50195d6bd213b10ce55feb0a8245c13992ff457bc4e855b468218f294d473b28fcc549f940bb" timestamp="1796812532" url="https://spariiox.github.io/voicesquad-releases/fdroid/repo" version="20002">
 		<description>Official VoiceSquad Android repository with Agora low-latency voice chat.</description>
 	</repo>
 	<application id="com.voicesquad.app.voice_squad">
@@ -9,18 +9,31 @@
 		<lastupdated>2026-12-09</lastupdated>
 		<name>VoiceSquad</name>
 		<summary>Low-latency gaming voice chat and squad communities</summary>
-		<desc>VoiceSquad is a low-latency gaming voice chat and squad communication app built with Flutter and Agora RTC.
+		<desc>VoiceSquad is a purpose-built, ultra-low latency gaming voice chat and private squad communication app engineered to run smoothly alongside mobile and desktop games without bloat, paywalls, or sluggish audio routing.
 
-Features:
-- Ultra-low latency voice channels powered by Agora SD-RTN
-- Voice Activity Detection (VAD) and Push-to-Talk (PTT) with notification quick controls
-- Per-user volume sliders, mute-for-me, priority speaker ducking, and staff moderation
-- Multi-server communities, invite codes, text channels, polls, and custom icons/banners
-- Built-in gaming soundboard and live connection latency badges
+WHY GAMERS CHOOSE VOICESQUAD OVER HEAVY CHAT APPS
+- Sub-40ms Edge Routing (Agora SD-RTN): Instead of routing voice through congested single-region relays, VoiceSquad connects through Agora's global Software-Defined Real-Time Network with selectable gateway regions (Auto, India, APAC, Japan, North America, Europe) and a built-in live network latency/jitter probe.
+- Zero Paywall Nitro Limits &amp; BYO Key Vault: Every squad server can pool up to 10 Agora project keys (10,000 free monthly minutes per key) with automated synchronized key-pool rotation (configurable threshold, e.g. 90%) and live Agora REST usage sync — keeping voice free for your entire community without subscription tiers.
+- Real-Time Gaming Audio Stream Control: Route voice cleanly over Android's Media stream (so Bluetooth/in-game audio won't drop to muffled phone-call quality) or switch between Speakerphone, Earpiece, and Bluetooth on the fly.
+- Persistent Background Voice Service: Keep talking while minimized in-game with a lightweight Android foreground notification bar offering 1-tap Push-to-Talk latch, Mute, Deafen, and Disconnect controls.
+
+PRO AUDIO DSP &amp; VOICE CONTROLS
+- Voice Activity Detection (VAD) &amp; Push-to-Talk (PTT): Fine-tune dB sensitivity (-100 dB to 0 dB) or use auto-sensitivity, plus customizable PTT hangover delay (0–2000 ms).
+- AI Noise Suppression (RNNoise): Suppress mechanical keyboards, fans, and background chatter using standard WebRTC NS or deep neural network RNNoise filtering, paired with Echo Cancellation and Automatic Gain Control.
+- Studio &amp; Comms Bitrate Modes: Switch between crisp Voice mode and 48 kHz stereo Music mode with adjustable Opus bitrate (8 kbps to 128 kbps) and up to 200% input/output boost.
+- Per-Player Mix &amp; Priority Ducking: Adjust individual teammate volumes (0%–200%), mute anyone locally just for yourself, and enable automatic audio ducking when you speak or when a Priority Speaker makes a callout.
+- 5-Second Local Mic Loopback Test &amp; Live VU Meter: Verify how your mic actually sounds through your headset before dropping into a match.
+
+PRIVATE SQUAD SERVERS, CHAT &amp; MODERATION
+- Private Invite-Only Squads: Create your own server or join friends via invite codes — no forced public lobbies.
+- Voice &amp; Text Channels: Run persistent voice parties alongside real-time text chat, live polls, custom server icons, and custom banners.
+- Role-Based Moderation &amp; Audit Tools: Owner, Moderator, and Captain permissions with live staff voice mute/unmute/kick, temporary or permanent server bans, and key vault management.
+- Gaming Soundboard: Trigger Gaming, Tactical, Meme, and Reaction clips with built-in anti-spam cooldowns.
+- Instant 1-Tap Profile Entry: Switch between Squad Accounts and Quick Guest profiles locally without losing your per-player audio mix.
 </desc>
 		<license>Proprietary</license>
-		<categories>Internet,Games</categories>
-		<category>Internet</category>
+		<categories>Voice Chat,Gaming</categories>
+		<category>Voice Chat</category>
 		<web></web>
 		<source>https://github.com/spariiox/voicesquad-releases</source>
 		<tracker>https://github.com/spariiox/voicesquad-releases/issues</tracker>

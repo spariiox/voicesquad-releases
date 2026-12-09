@@ -10,7 +10,7 @@
     "--use-date-from-apk"
   ],
   "disabled": [],
-  "endTimestamp": 1796809563864,
+  "endTimestamp": 1796812536705,
   "failedBuilds": {},
   "jarsigner": "/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64/bin/jarsigner",
   "keytool": "/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64/bin/keytool",
@@ -24,17 +24,17 @@
     "com.voicesquad.app.voice_squad"
   ],
   "stages": {
-    "archive_old_apks archive": 1796809557786,
-    "delete_disabled_builds": 1796809554764,
-    "index.make archive": 1796809557786,
-    "index.make repo": 1796809560928,
-    "prepare_apps archive": 1796809557786,
-    "prepare_apps repo": 1796809560926,
-    "process_apks": 1796809554765,
-    "read_added_date_from_all_apks": 1796809557785,
-    "remove_apks": 1796809557785,
-    "scan_repo_files": 1796809557784
+    "archive_old_apks archive": 1796812528090,
+    "delete_disabled_builds": 1796812523582,
+    "index.make archive": 1796812528091,
+    "index.make repo": 1796812532666,
+    "prepare_apps archive": 1796812528091,
+    "prepare_apps repo": 1796812532663,
+    "process_apks": 1796812523583,
+    "read_added_date_from_all_apks": 1796812528090,
+    "remove_apks": 1796812528088,
+    "scan_repo_files": 1796812528088
   },
-  "startTimestamp": 1796809554000,
+  "startTimestamp": 1796812523000,
   "subcommand": "update"
 }

@@ -1,8 +1,21 @@
-VoiceSquad is a low-latency gaming voice chat and squad communication app built with Flutter and Agora RTC.
+VoiceSquad is a purpose-built, ultra-low latency gaming voice chat and private squad communication app engineered to run smoothly alongside mobile and desktop games without bloat, paywalls, or sluggish audio routing.
 
-Features:
-- Ultra-low latency voice channels powered by Agora SD-RTN
-- Voice Activity Detection (VAD) and Push-to-Talk (PTT) with notification quick controls
-- Per-user volume sliders, mute-for-me, priority speaker ducking, and staff moderation
-- Multi-server communities, invite codes, text channels, polls, and custom icons/banners
-- Built-in gaming soundboard and live connection latency badges
+WHY GAMERS CHOOSE VOICESQUAD OVER HEAVY CHAT APPS
+- Sub-40ms Edge Routing (Agora SD-RTN): Instead of routing voice through congested single-region relays, VoiceSquad connects through Agora's global Software-Defined Real-Time Network with selectable gateway regions (Auto, India, APAC, Japan, North America, Europe) and a built-in live network latency/jitter probe.
+- Zero Paywall Nitro Limits & BYO Key Vault: Every squad server can pool up to 10 Agora project keys (10,000 free monthly minutes per key) with automated synchronized key-pool rotation (configurable threshold, e.g. 90%) and live Agora REST usage sync — keeping voice free for your entire community without subscription tiers.
+- Real-Time Gaming Audio Stream Control: Route voice cleanly over Android's Media stream (so Bluetooth/in-game audio won't drop to muffled phone-call quality) or switch between Speakerphone, Earpiece, and Bluetooth on the fly.
+- Persistent Background Voice Service: Keep talking while minimized in-game with a lightweight Android foreground notification bar offering 1-tap Push-to-Talk latch, Mute, Deafen, and Disconnect controls.
+
+PRO AUDIO DSP & VOICE CONTROLS
+- Voice Activity Detection (VAD) & Push-to-Talk (PTT): Fine-tune dB sensitivity (-100 dB to 0 dB) or use auto-sensitivity, plus customizable PTT hangover delay (0–2000 ms).
+- AI Noise Suppression (RNNoise): Suppress mechanical keyboards, fans, and background chatter using standard WebRTC NS or deep neural network RNNoise filtering, paired with Echo Cancellation and Automatic Gain Control.
+- Studio & Comms Bitrate Modes: Switch between crisp Voice mode and 48 kHz stereo Music mode with adjustable Opus bitrate (8 kbps to 128 kbps) and up to 200% input/output boost.
+- Per-Player Mix & Priority Ducking: Adjust individual teammate volumes (0%–200%), mute anyone locally just for yourself, and enable automatic audio ducking when you speak or when a Priority Speaker makes a callout.
+- 5-Second Local Mic Loopback Test & Live VU Meter: Verify how your mic actually sounds through your headset before dropping into a match.
+
+PRIVATE SQUAD SERVERS, CHAT & MODERATION
+- Private Invite-Only Squads: Create your own server or join friends via invite codes — no forced public lobbies.
+- Voice & Text Channels: Run persistent voice parties alongside real-time text chat, live polls, custom server icons, and custom banners.
+- Role-Based Moderation & Audit Tools: Owner, Moderator, and Captain permissions with live staff voice mute/unmute/kick, temporary or permanent server bans, and key vault management.
+- Gaming Soundboard: Trigger Gaming, Tactical, Meme, and Reaction clips with built-in anti-spam cooldowns.
+- Instant 1-Tap Profile Entry: Switch between Squad Accounts and Quick Guest profiles locally without losing your per-player audio mix.

@@ -80,7 +80,7 @@
     "signer": "7ef14e44cac575dc0b4b3f6f6be5fc54851aef768649cc93188b36db9b4da73b",
     "size": 99778259,
     "apkName": "VoiceSquad-v1.0.0-arm64-v8a.apk",
-    "added": 1796809554.013471
+    "added": 1796809554.0
   },
   "VoiceSquad-v1.0.0-armeabi-v7a.apk": {
     "hash": "4c8f63e802dc966d0f47030347660f14d6676586e8da7e9f4c5cbeebb443659a",
@@ -161,7 +161,7 @@
     "signer": "7ef14e44cac575dc0b4b3f6f6be5fc54851aef768649cc93188b36db9b4da73b",
     "size": 79326445,
     "apkName": "VoiceSquad-v1.0.0-armeabi-v7a.apk",
-    "added": 1796809553.775468
+    "added": 1796809553.0
   },
   "VoiceSquad-v1.0.0-x86_64.apk": {
     "hash": "104b8bfb42803cf4d551f05f846cdcb93813561db4166ced165ea660eeb6cdd1",
@@ -242,6 +242,6 @@
     "signer": "7ef14e44cac575dc0b4b3f6f6be5fc54851aef768649cc93188b36db9b4da73b",
     "size": 80406749,
     "apkName": "VoiceSquad-v1.0.0-x86_64.apk",
-    "added": 1796809553.840469
+    "added": 1796809553.0
   }
 }
