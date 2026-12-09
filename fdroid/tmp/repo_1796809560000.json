@@ -1,0 +1,273 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "VoiceSquad F-Droid Repo"
+    },
+    "description": {
+      "en-US": "Official VoiceSquad Android repository with Agora low-latency voice chat."
+    },
+    "icon": {
+      "en-US": {
+        "name": "/icons/icon.png",
+        "sha256": "3c34e1f298d0c9ea3455d46db6b7759c8211a49e9ec6e44b635fc5c87dfb4180",
+        "size": 1443
+      }
+    },
+    "address": "https://spariiox.github.io/voicesquad-releases/fdroid/repo",
+    "timestamp": 1796809560000,
+    "categories": {
+      "Games": {
+        "name": {
+          "en-US": "Games"
+        }
+      },
+      "Internet": {
+        "name": {
+          "en-US": "Internet"
+        }
+      }
+    }
+  },
+  "packages": {
+    "com.voicesquad.app.voice_squad": {
+      "metadata": {
+        "added": 1796809553000,
+        "categories": [
+          "Internet",
+          "Games"
+        ],
+        "issueTracker": "https://github.com/spariiox/voicesquad-releases/issues",
+        "lastUpdated": 1796809554000,
+        "license": "Proprietary",
+        "sourceCode": "https://github.com/spariiox/voicesquad-releases",
+        "authorName": "spariiox",
+        "name": {
+          "en-US": "VoiceSquad"
+        },
+        "summary": {
+          "en-US": "Low-latency gaming voice chat and squad communities"
+        },
+        "description": {
+          "en-US": "VoiceSquad is a low-latency gaming voice chat and squad communication app built with Flutter and Agora RTC.\n\nFeatures:\n- Ultra-low latency voice channels powered by Agora SD-RTN\n- Voice Activity Detection (VAD) and Push-to-Talk (PTT) with notification quick controls\n- Per-user volume sliders, mute-for-me, priority speaker ducking, and staff moderation\n- Multi-server communities, invite codes, text channels, polls, and custom icons/banners\n- Built-in gaming soundboard and live connection latency badges\n"
+        },
+        "icon": {
+          "en-US": {
+            "name": "/com.voicesquad.app.voice_squad/en-US/icon_KnFdVpFc0wTEb_NKyvJWpkTCTtXJpOLeRt3G0QpfSfQ=.png",
+            "sha256": "2a715d56915cd304c46ff34acaf256a644c24ed5c9a4e2de46ddc6d10a5f49f4",
+            "size": 1406
+          }
+        },
+        "preferredSigner": "7ef14e44cac575dc0b4b3f6f6be5fc54851aef768649cc93188b36db9b4da73b"
+      },
+      "versions": {
+        "104b8bfb42803cf4d551f05f846cdcb93813561db4166ced165ea660eeb6cdd1": {
+          "added": 1796809553000,
+          "file": {
+            "name": "/VoiceSquad-v1.0.0-x86_64.apk",
+            "sha256": "104b8bfb42803cf4d551f05f846cdcb93813561db4166ced165ea660eeb6cdd1",
+            "size": 80406749
+          },
+          "manifest": {
+            "nativecode": [
+              "x86_64"
+            ],
+            "versionName": "1.0.0",
+            "versionCode": 4001,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "7ef14e44cac575dc0b4b3f6f6be5fc54851aef768649cc93188b36db9b4da73b"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.RECORD_AUDIO"
+              },
+              {
+                "name": "android.permission.MODIFY_AUDIO_SETTINGS"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.BLUETOOTH",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.BLUETOOTH_CONNECT"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MICROPHONE"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.READ_PHONE_STATE"
+              },
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.ACCESS_WIFI_STATE"
+              },
+              {
+                "name": "com.voicesquad.app.voice_squad.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"
+              }
+            ]
+          }
+        },
+        "d5f67198ca566cad0aa325b821431a560e6cb67c69a5f75aa7526c343dc89568": {
+          "added": 1796809554000,
+          "file": {
+            "name": "/VoiceSquad-v1.0.0-arm64-v8a.apk",
+            "sha256": "d5f67198ca566cad0aa325b821431a560e6cb67c69a5f75aa7526c343dc89568",
+            "size": 99778259
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "1.0.0",
+            "versionCode": 2001,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "7ef14e44cac575dc0b4b3f6f6be5fc54851aef768649cc93188b36db9b4da73b"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.RECORD_AUDIO"
+              },
+              {
+                "name": "android.permission.MODIFY_AUDIO_SETTINGS"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.BLUETOOTH",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.BLUETOOTH_CONNECT"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MICROPHONE"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.READ_PHONE_STATE"
+              },
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.ACCESS_WIFI_STATE"
+              },
+              {
+                "name": "com.voicesquad.app.voice_squad.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"
+              }
+            ]
+          }
+        },
+        "4c8f63e802dc966d0f47030347660f14d6676586e8da7e9f4c5cbeebb443659a": {
+          "added": 1796809553000,
+          "file": {
+            "name": "/VoiceSquad-v1.0.0-armeabi-v7a.apk",
+            "sha256": "4c8f63e802dc966d0f47030347660f14d6676586e8da7e9f4c5cbeebb443659a",
+            "size": 79326445
+          },
+          "manifest": {
+            "nativecode": [
+              "armeabi-v7a"
+            ],
+            "versionName": "1.0.0",
+            "versionCode": 1001,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "7ef14e44cac575dc0b4b3f6f6be5fc54851aef768649cc93188b36db9b4da73b"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.RECORD_AUDIO"
+              },
+              {
+                "name": "android.permission.MODIFY_AUDIO_SETTINGS"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.BLUETOOTH",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.BLUETOOTH_CONNECT"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MICROPHONE"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.READ_PHONE_STATE"
+              },
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.ACCESS_WIFI_STATE"
+              },
+              {
+                "name": "com.voicesquad.app.voice_squad.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

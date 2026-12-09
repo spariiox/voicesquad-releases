@@ -1,0 +1,8 @@
+VoiceSquad is a low-latency gaming voice chat and squad communication app built with Flutter and Agora RTC.
+
+Features:
+- Ultra-low latency voice channels powered by Agora SD-RTN
+- Voice Activity Detection (VAD) and Push-to-Talk (PTT) with notification quick controls
+- Per-user volume sliders, mute-for-me, priority speaker ducking, and staff moderation
+- Multi-server communities, invite codes, text channels, polls, and custom icons/banners
+- Built-in gaming soundboard and live connection latency badges

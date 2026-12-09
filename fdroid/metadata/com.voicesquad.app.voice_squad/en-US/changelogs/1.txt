@@ -1,0 +1,1 @@
+Initial VoiceSquad Android release with Agora low-latency voice channels, Key Vault rotation, soundboard, and multi-server chat.
